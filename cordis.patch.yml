@@ -1,0 +1,7 @@
+# 卡顿模式：宿主钩子按 preset `lag` 认会话。
+- insert:
+    - id: dsh-lag
+      name: dsh-lag
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: lag
