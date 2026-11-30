@@ -37,5 +37,14 @@
   },
   "engines": {
     "node": ">=22.16.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jj55582498-ship-it/dsh-lag.git"
+  },
+  "homepage": "https://github.com/jj55582498-ship-it/dsh-lag#readme",
+  "bugs": {
+    "url": "https://github.com/jj55582498-ship-it/dsh-lag/issues"
+  },
+  "author": "jj55582498"
 }
